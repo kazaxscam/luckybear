@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /.vercel/
+
+User-agent: Yandex
+Allow: /
+Disallow: /404.html
+Disallow: /.vercel/
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&fbclid&yclid&gclid&ref&from&openstat
+
+User-agent: Googlebot
+Allow: /
+Disallow: /404.html
+
+Host: https://luckybear-igra.ru
+Sitemap: https://luckybear-igra.ru/sitemap.xml
